@@ -12,4 +12,4 @@ There are 3 main breakpoints in use for this website:
 
 The recommended way to design responsive websites to use a 'mobile first' approach. Which means designing your site for the small breakpoint, and then scaling it up for larger screens.
 
-# The Grid System
+# CSS Utility Classes
